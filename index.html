@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cyber Academy</title>
+<meta name="claude:search" content="Arabic landing page for a cybersecurity learning academy. Visitors solve a small Caesar cipher challenge, browse a learning path of courses, and try a demo sign-up form.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f7;--card:#fff;--ink:#13233f;--mute:#52627d;--main:#1f4fd8;--on:#fff;--hi:#ffd23f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a33;--card:#182747;--ink:#e8eefb;--mute:#a8b6d3;--main:#8fb0ff;--on:#0e1a33;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1a33;--card:#182747;--ink:#e8eefb;--mute:#a8b6d3;--main:#8fb0ff;--on:#0e1a33;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+main,header,footer{max-width:720px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center}
+a{color:var(--main)}
+h1{font-size:2.1rem;line-height:1.4;margin:24px 0 8px}
+h2{margin:48px 0 12px}
+p{color:var(--mute);margin:0 0 12px}
+.box{background:var(--card);border-radius:12px;padding:20px;margin-top:24px}
+.code{direction:ltr;text-align:center;font:700 2rem monospace;letter-spacing:.2em;background:var(--hi);color:#13233f;border-radius:8px;padding:12px}
+input,select,button{font:inherit;width:100%;padding:10px;margin-top:10px;border-radius:8px;border:1px solid var(--mute);background:var(--card);color:var(--ink)}
+button{background:var(--main);color:var(--on);border:0;font-weight:700;cursor:pointer}
+:focus-visible{outline:3px solid var(--hi)}
+ol{padding-inline-start:24px}
+li{margin-bottom:16px}
+li::marker{color:var(--main);font-weight:700}
+</style>
+</head>
+<body>
+<header><strong dir="ltr">Cyber Academy</strong><a href="#join">سجّل معنا</a></header>
+<main id="lessons" hidden>
+<p><a href="#home">رجوع للرئيسية</a></p>
+<article id="lesson-1"><h1>أساسيات الشبكات</h1><p>كل جهاز في الشبكة عنده عنوان IP. البيانات بتتقسم لحزم، والبروتوكولات بتحدد طريقة نقلها: TCP يتأكد من الوصول، وUDP أسرع بدون تأكيد. وDNS يحوّل اسم الموقع لعنوان IP.</p><p><strong>تمرين:</strong> اكتب <bdi>ping localhost</bdi> في سطر الأوامر ولاحظ النتيجة.</p></article>
+<article id="lesson-2"><h1>نظام Linux</h1><p>أهم الأوامر: <bdi>pwd</bdi> يعرض مكانك، <bdi>ls -l</bdi> يعرض الملفات وصلاحياتها، <bdi>cd</bdi> ينقلك، و<bdi>chmod</bdi> يغيّر الصلاحيات. الصلاحيات ثلاثة: قراءة وكتابة وتنفيذ.</p><p><strong>تمرين:</strong> أنشئ ملف بالأمر <bdi>touch notes.txt</bdi> ثم اعرض صلاحياته.</p></article>
+<article id="lesson-3"><h1>أمن تطبيقات الويب</h1><p>من أشهر الثغرات حقن SQL وXSS، وسببها الثقة في مدخلات المستخدم. الحماية: استعلامات مُعدّة مسبقاً (Prepared Statements)، وترميز المخرجات، والتحقق من الصلاحيات في الخادم.</p><p><strong>تمرين:</strong> راجع نموذج في مشروعك: هل الخادم بيتحقق من كل حقل؟</p></article>
+<article id="lesson-4"><h1>الدفاع والاستجابة للحوادث</h1><p>السجلات بتوريك الحصل في النظام. محاولات دخول فاشلة كتيرة ممكن تعني هجوم تخمين. خطوات الاستجابة: اكتشف، اعزل، عالج، استرجع، ووثّق.</p><p><strong>تمرين:</strong> اكتب خطة من خمس خطوات لحساب مخترق.</p></article>
+</main>
+<main id="home">
+<h1>اتعلّم تحمي الأنظمة، خطوة بخطوة</h1>
+<p>دروس أمن سيبراني بالعربي للمبتدئين، مع تحديات عملية وقانونية.</p>
+
+<section class="box">
+<h2 style="margin-top:0">جرّب أول تحدي</h2>
+<p>الكلمة دي مشفّرة بشفرة قيصر: كل حرف متقدّم 3 خانات. فكّها.</p>
+<div class="code">VHFXUH</div>
+<form id="ch"><input id="ans" dir="ltr" aria-label="إجابتك" placeholder="اكتب الكلمة بالإنجليزي"><button>تحقّق من الإجابة</button></form>
+<p id="res" role="status"></p>
+</section>
+
+<h2>مسار التعلّم</h2>
+<ol>
+<li><strong><a href="#lesson-1">أساسيات الشبكات</a></strong><p>عناوين IP، البروتوكولات، وكيف تنتقل البيانات.</p></li>
+<li><strong><a href="#lesson-2">نظام Linux</a></strong><p>سطر الأوامر والصلاحيات وإدارة الملفات.</p></li>
+<li><strong><a href="#lesson-3">أمن تطبيقات الويب</a></strong><p>أشهر الثغرات وطرق سدّها، في معامل مخصصة للتدريب.</p></li>
+<li><strong><a href="#lesson-4">الدفاع والاستجابة للحوادث</a></strong><p>قراءة السجلات واكتشاف الهجوم والتعامل معه.</p></li>
+</ol>
+
+<section class="box" id="join">
+<h2 style="margin-top:0">سجّل معنا</h2>
+<form id="reg">
+<input required name="name" aria-label="الاسم" placeholder="الاسم">
+<input required name="email" type="email" aria-label="البريد الإلكتروني" placeholder="البريد الإلكتروني">
+<select name="level" aria-label="المستوى"><option>مبتدئ</option><option>متوسط</option></select>
+<button>سجّل</button>
+</form>
+<p id="ok" role="status"></p>
+</section>
+</main>
+<footer><p>التدريب يكون فقط على أنظمة تملكها أو عندك إذن باختبارها.</p></footer>
+<script>
+const $=id=>document.getElementById(id);
+function route(){const h=location.hash.slice(1),l=/^lesson-[1-4]$/.test(h);$('lessons').hidden=!l;$('home').hidden=l;document.querySelectorAll('article').forEach(a=>a.hidden=a.id!==h);if(l)scrollTo(0,0);else if(h==='join')$('join').scrollIntoView()}
+addEventListener('hashchange',route);route();
+$('ch').onsubmit=e=>{e.preventDefault();$('res').textContent=$('ans').value.trim().toUpperCase()==='SECURE'?'صحيح! الكلمة هي SECURE.':'لسه. رجّع كل حرف 3 خانات، مثلاً V تصبح S.'};
+// ضع هنا رابط النموذج من Formspree، مثل https://formspree.io/f/xxxx
+const FORM_URL='';
+if(!FORM_URL){$('reg').querySelector('button').disabled=true;$('ok').textContent='التسجيل لم يُفتح بعد.'}
+else $('ok').textContent='نستخدم اسمك وبريدك للتواصل معك بخصوص الدروس فقط.';
+$('reg').onsubmit=async e=>{e.preventDefault();if(!FORM_URL)return;const f=e.target,btn=f.querySelector('button');btn.disabled=true;$('ok').textContent='جاري الإرسال...';
+try{const r=await fetch(FORM_URL,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();$('ok').textContent='تم تسجيلك بنجاح.'}
+catch{$('ok').textContent='فشل الإرسال. تأكد من الاتصال وحاول مرة ثانية.'}btn.disabled=false};
+document.querySelectorAll('article').forEach(a=>{const b=document.createElement('button'),k='done-'+a.id;
+const show=d=>b.textContent=d?'أكملت هذا الدرس ✓':'علّم الدرس كمكتمل';let d=false;try{d=localStorage.getItem(k)==='1'}catch{}show(d);
+b.onclick=()=>{d=!d;try{localStorage.setItem(k,d?'1':'0')}catch{}show(d)};a.append(b)});
+</script>
+</body>
+</html>
